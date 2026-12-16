@@ -1,53 +1,255 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-   <h1>MY STUDENT PROFILE - LAB 2</h1>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home - Vinothini Segaran</title>
+
+    <style>
+
+        /* General styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #F6F3ED;
+            color: #19283B;
+            line-height: 1.7;
+        }
+
+        /* Header */
+        header {
+            background-color: #101D30;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #E8D7B5;
+            font-family: Georgia, serif;
+            font-size: 22px;
+            letter-spacing: 3px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #101D30;
+            padding: 15px;
+            text-align: center;
+            border-top: 1px solid #344052;
+        }
+
+        nav a {
+            color: #E8E1D5;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #D6B77A;
+        }
+
+        /* Main introduction */
+        .hero {
+            text-align: center;
+            padding: 75px 20px 55px;
+            background-color: #F6F3ED;
+        }
+
+        .subtitle {
+            color: #A48656;
+            font-size: 13px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .hero h2 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            color: #19283B;
+            margin-bottom: 10px;
+        }
+
+        .programme {
+            font-size: 18px;
+            color: #A48656;
+            margin-bottom: 8px;
+        }
+
+        .university {
+            color: #68717C;
+            font-size: 15px;
+        }
+
+        /* Content sections */
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: #FFFFFF;
+            padding: 35px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(16, 29, 48, 0.06);
+        }
+
+        .section h2 {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            color: #19283B;
+            margin-bottom: 15px;
+        }
+
+        .section p {
+            color: #68717C;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        /* Profile image */
+        .profile-image {
+            display: block;
+            width: 200px;
+            height: 240px;
+            object-fit: cover;
+            margin: 20px auto;
+            border: 4px solid #E8D7B5;
+            border-radius: 10px;
+        }
+
+        /* Career interest */
+        .career {
+            border-left: 4px solid #A48656;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #101D30;
+            color: #C7BDAE;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+        /* Mobile responsive design */
+        @media (max-width: 600px) {
+
+            nav a {
+                display: inline-block;
+                margin: 6px 8px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+
+            .section {
+                padding: 25px;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
 
+    <!-- Website header -->
+    <header>
+        <h1>MY STUDENT PROFILE - LAB 2</h1>
+    </header>
+
+    <!-- Navigation bar -->
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="education.html">Education</a> |
-        <a href="skills.html">Skills</a> |
-        <a href="projects.html">Projects</a> |
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
     </nav>
 
-    <h1>VINOTHINI SEGARAN</h1>
+    <!-- Main introduction -->
+    <div class="hero">
 
-    <h2>Bachelor of Computer Science (Hons)</h2>
+        <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
 
-    <p>Universiti Selangor (UNISEL)</p>
+        <h2>VINOTHINI SEGARAN</h2>
 
-    <h2>Welcome to My Resume Website</h2>
+        <p class="programme">
+            Bachelor of Computer Science (Hons)
+        </p>
 
-    <p>
-        Hello! I am a first-year Bachelor of Computer Science
-        student at Universiti Selangor (UNISEL).
-        I am passionate about technology and interested in
-        exploring different areas of computing.
-    </p>
+        <p class="university">
+            Universiti Selangor (UNISEL)
+        </p>
 
-    <p>
-        I am currently building my knowledge in computer science,
-        developing my technical abilities and improving my
-        problem-solving skills.
-    </p>
+    </div>
 
-    <h2>My Profile Picture</h2>
+    <!-- Main content -->
+    <div class="container">
 
-    <img src="profile.jpg.jpeg"
-         alt="Profile picture of Vinothini Segaran"
-         width="200">
+        <!-- About me -->
+        <div class="section">
 
-    <h2>My Career Interest</h2>
+            <h2>About Me</h2>
 
-    <p>
-        I am particularly interested in cybersecurity and
-        hope to develop the knowledge and practical skills
-        needed to contribute to the technology industry.
-    </p>
+            <p>
+                Hello! I am a first-year Bachelor of Computer Science
+                student at Universiti Selangor (UNISEL).
+                I am passionate about technology and interested in
+                exploring different areas of computing.
+            </p>
+
+            <p>
+                I am currently building my knowledge in computer science,
+                developing my technical abilities and improving my
+                problem-solving skills.
+            </p>
+
+        </div>
+
+        <!-- Profile picture -->
+        <div class="section">
+
+            <h2>My Profile</h2>
+
+            <img src="profile.jpg.jpeg"
+                 alt="Profile picture of Vinothini Segaran"
+                 class="profile-image">
+
+        </div>
+
+        <!-- Career interest -->
+        <div class="section career">
+
+            <h2>My Career Interest</h2>
+
+            <p>
+                I am particularly interested in cybersecurity and
+                hope to develop the knowledge and practical skills
+                needed to contribute to the technology industry.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Vinothini Segaran. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
